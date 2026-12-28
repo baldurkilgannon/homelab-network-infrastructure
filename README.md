@@ -150,8 +150,6 @@ Additional VLANs: 30 (trusted users), 40 (guest), 50 (IP cameras, planned defaul
 ## Repository layout
 
 ```
-diagrams/       Topology and segmentation diagrams
-configs/        Sanitized MikroTik, OPNsense, Proxmox, and Docker configs
+configs/        Sanitized MikroTik and Proxmox configs
 case-studies/   Technical write-ups
-benchmarks/     Measurement methodology, raw data, and plots
 ```
